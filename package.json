@@ -1,0 +1,71 @@
+{
+  "id": "facial-expression-analysis",
+  "name": "Facial Expression Analysis",
+  "version": "1.0.0",
+  "description": "Analyze facial action units (AUs) from OpenFace data with visualization and statistical analysis",
+  "entryPoint": "index.ts",
+  "permissions": ["file"],
+  "keywords": [
+    "facial-expression",
+    "openface",
+    "au",
+    "action-units",
+    "face-analysis",
+    "emotion-recognition",
+    "facs",
+    "computer-vision"
+  ],
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "homepage": "https://github.com/openclaw/skills/tree/main/skills/facial-expression-analysis",
+  "bugs": "https://github.com/openclaw/skills/issues",
+  "engines": {
+    "openclaw": ">=2026.0.0"
+  },
+  "clawdbot": {
+    "emoji": "😊",
+    "requires": {
+      "bins": ["python3", "matplotlib", "seaborn", "pandas", "numpy"],
+      "env": [],
+      "os": ["linux", "darwin", "win32"],
+      "apiKeys": []
+    },
+    "install": []
+  },
+  "categories": [
+    "analysis",
+    "visualization",
+    "research",
+    "psychology"
+  ],
+  "examples": [
+    {
+      "description": "Parse OpenFace data",
+      "command": "Parse OpenFace data: ./data/participant_001.csv"
+    },
+    {
+      "description": "Generate AU radar chart",
+      "command": "Generate AU radar chart for participant 001"
+    },
+    {
+      "description": "AU correlation heatmap",
+      "command": "Create AU correlation heatmap"
+    },
+    {
+      "description": "Gender-specific analysis",
+      "command": "Generate gender-specific AU heatmaps"
+    },
+    {
+      "description": "Confidence distribution",
+      "command": "Show confidence distribution for all participants"
+    },
+    {
+      "description": "Significant AU comparison",
+      "command": "Compare significant AUs between male and female"
+    },
+    {
+      "description": "Comprehensive report",
+      "command": "Generate comprehensive facial analysis report"
+    }
+  ]
+}
